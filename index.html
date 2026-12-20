@@ -634,10 +634,7 @@ footer{background:#04150e;padding:80px 40px 60px;text-align:center;border-top:1p
 
 /* ===================== BẢN V2 ===================== */
 /* Chữ cần chị xác nhận */
-.cx{text-decoration:underline dotted #C9A24B;text-decoration-thickness:2px;text-underline-offset:4px;cursor:help}
-#draft-note{position:fixed;left:16px;bottom:16px;z-index:2000;display:flex;align-items:center;gap:10px;max-width:calc(100vw - 32px);padding:10px 12px 10px 16px;background:#FFF6D6;color:#0A3323;border:1px solid #C9A24B;border-radius:10px;box-shadow:0 10px 30px rgba(0,0,0,.3);font-size:13px;line-height:1.4}
-#draft-note b{font-weight:700}
-#draft-note button{flex-shrink:0;width:26px;height:26px;border:0;border-radius:6px;background:rgba(10,51,35,.1);color:#0A3323;font-size:16px;cursor:pointer}
+.case-g>.case-c:last-child:nth-child(odd){grid-column:1/-1}
 
 /* Hero: lời hứa và hành trình 3 bước */
 .hdesc b{color:var(--gl);font-weight:700}
@@ -763,7 +760,6 @@ footer{background:#04150e;padding:80px 40px 60px;text-align:center;border-top:1p
   .frow2{grid-template-columns:1fr}
   .fit{margin-top:40px}
   .fit-c{padding:20px}
-  #draft-note{font-size:12px;left:8px;bottom:8px}
 }
 </style>
 </head>
@@ -805,7 +801,7 @@ footer{background:#04150e;padding:80px 40px 60px;text-align:center;border-top:1p
       <span class='iey' data-i18n='hero.tag'>Wealth &middot; Freedom &middot; Shine</span>
       <h1 class='ht' data-i18n='hero.title'><span>Kiến Tạo</span><span><em>Di Sản Tài Chính</em></span></h1>
       <p class='hdesc' data-i18n='hero.desc'>Giúp chủ doanh nghiệp SME sản xuất, thương mại có doanh thu <b>10&ndash;100 tỷ</b> chuẩn bị tài chính để mở rộng an toàn, vay vốn và gọi vốn, bằng cách nhìn doanh nghiệp qua con mắt ngân hàng và nhà đầu tư.</p>
-      <p class='hpromise' data-i18n='hero.promise'><b>Mục tiêu đồng hành:</b> <span class='cx' title='Cần chị xác nhận'>dòng tiền thặng dư tăng ít nhất 5% mỗi năm</span></p>
+      <p class='hpromise' data-i18n='hero.promise'><b>Mục tiêu đồng hành:</b> <span>dòng tiền thặng dư tăng ít nhất 5% mỗi năm</span></p>
       <div class='hcore-wrap'>
         <div class='hcore-t' data-i18n='hero.core.t'>Hành trình 3 bước</div>
         <ol class='hjn'>
@@ -820,7 +816,7 @@ footer{background:#04150e;padding:80px 40px 60px;text-align:center;border-top:1p
     </div>
     <div class='hstat'>
       <div class='hstat-i' data-i18n='hero.stat1'><span class='hstat-n lg'>10+</span><span class='hstat-l'>Năm Tài Chính &ndash; Ngân Hàng</span></div>
-      <div class='hstat-i' data-i18n='hero.stat2'><span class='hstat-n'>ACB</span><span class='hstat-l'><span class='cx' title='Cần chị xác nhận'>Hội Sở &middot; Khối Bán Lẻ</span></span></div>
+      <div class='hstat-i' data-i18n='hero.stat2'><span class='hstat-n'>ACB</span><span class='hstat-l'><span>Hội Sở &middot; Khối Bán Lẻ</span></span></div>
       <div class='hstat-i' data-i18n='hero.stat3'><span class='hstat-n'>2 lần</span><span class='hstat-l'>Xây Dựng Chiến Lược 5 Năm</span></div>
       <div class='hstat-i' data-i18n='hero.stat4'><span class='hstat-n'>Hàng chục tỷ</span><span class='hstat-l'>Tiết Kiệm Mỗi Năm Cho ACB</span></div>
     </div>
@@ -997,7 +993,7 @@ footer{background:#04150e;padding:80px 40px 60px;text-align:center;border-top:1p
         <div class='case-c fu'>
           <div class='case-n'>5%</div>
           <div class='case-l' data-i18n='case.l1'>Biên lợi nhuận tăng sau 3 tháng đồng hành</div>
-          <div class='case-m' data-i18n='case.m1'><span class='cx' title='Cần chị bổ sung'>Doanh nghiệp [ngành nghề]</span> &middot; Bước 02</div>
+          <div class='case-m' data-i18n='case.m1'>Bước 02</div>
         </div>
         <div class='case-c fu'>
           <div class='case-n' data-i18n='case.n2'>3&ndash;4 tháng</div>
@@ -1008,11 +1004,6 @@ footer{background:#04150e;padding:80px 40px 60px;text-align:center;border-top:1p
           <div class='case-n' data-i18n='case.n3'>Hàng chục tỷ</div>
           <div class='case-l' data-i18n='case.l3'>Chi phí tiết kiệm mỗi năm cho Ban điều hành ACB</div>
           <div class='case-m' data-i18n='case.m3'>Thực chiến tại ACB</div>
-        </div>
-        <div class='case-c todo fu'>
-          <div class='case-n'>?</div>
-          <div class='case-l' data-i18n='case.l4'>Kết quả cho Bước 03: Gia tăng tài sản cá nhân</div>
-          <div class='case-m'><span class='cx' title='Cần chị bổ sung'>Cần chị bổ sung con số và ví dụ</span></div>
         </div>
       </div>
     </div>
@@ -1028,11 +1019,11 @@ footer{background:#04150e;padding:80px 40px 60px;text-align:center;border-top:1p
       <div class='fu'>
         <div class='abt-hdg' data-i18n='abt.hdg'>Gặp Cố vấn Tài chính</div>
         <div class='abt-name'>Phan Tuyết Trinh</div>
-        <p class='abt-d' data-i18n='abt.d'>Hơn 10 năm trong ngành Tài chính &ndash; Ngân hàng. Trinh bắt đầu tại phòng Tài chính, Hội sở ACB, đi từ nhân viên, chuyên viên đến <span class='cx' title='Cần chị xác nhận chức danh'>Giám đốc Tài chính Khối Bán lẻ</span>. Trinh trực tiếp tư vấn cho Ban điều hành và các công ty con, xây dựng kế hoạch kinh doanh và mô hình định giá sản phẩm. Bên ngoài ngân hàng, Trinh đồng hành cùng các doanh nghiệp SME và Start-up.</p>
+        <p class='abt-d' data-i18n='abt.d'>Hơn 10 năm trong ngành Tài chính &ndash; Ngân hàng. Trinh bắt đầu tại phòng Tài chính, Hội sở ACB, đi từ nhân viên, chuyên viên đến <span>Giám đốc Tài chính Khối Bán lẻ</span>. Trinh trực tiếp tư vấn cho Ban điều hành và các công ty con, xây dựng kế hoạch kinh doanh và mô hình định giá sản phẩm. Bên ngoài ngân hàng, Trinh đồng hành cùng các doanh nghiệp SME và Start-up.</p>
         <ul class='abt-ach' data-i18n='abt.ach'>
           <li>2 lần tham gia xây dựng chiến lược 5 năm của ngân hàng</li>
           <li>Giúp Ban điều hành tiết kiệm hàng chục tỷ đồng mỗi năm</li>
-          <li><span class='cx' title='Cần chị xác nhận thứ hạng'>Top 10</span> The Next Leader, chương trình đào tạo lãnh đạo kế cận của ACB</li>
+          <li><span>Top 10</span> The Next Leader, chương trình đào tạo lãnh đạo kế cận của ACB</li>
           <li>Nhiều năm đạt danh hiệu nhân viên xuất sắc</li>
           <li>Thạc sĩ Tài chính (UEH) &middot; Chứng chỉ khai vấn ICF &middot; CFA-CFP</li>
         </ul>
@@ -1114,7 +1105,7 @@ footer{background:#04150e;padding:80px 40px 60px;text-align:center;border-top:1p
             <span class='rm-no'>04</span>
             <div class='pkg-name'>Financial Legacy</div>
             <p class='pkg-desc' data-i18n='rm.desc4'>Đồng hành 1 năm, kiến tạo Di sản tài chính dài hạn cho Doanh nghiệp.</p>
-            <p class='rm-get' data-i18n='rm.get4'><b>Bạn nhận:</b> Trinh đồng hành <span class='cx' title='Cần chị xác nhận'>mỗi tuần một buổi 1,5&ndash;2 giờ</span> trong 1 năm.</p>
+            <p class='rm-get' data-i18n='rm.get4'><b>Bạn nhận:</b> Trinh đồng hành <span>mỗi tuần một buổi 1,5&ndash;2 giờ</span> trong 1 năm.</p>
           </div>
         </div>
       </div>
@@ -1239,7 +1230,6 @@ footer{background:#04150e;padding:80px 40px 60px;text-align:center;border-top:1p
   <div class='fcp'>&copy; 2026 Phan Tuyết Trinh.</div>
 </footer>
 
-<div id='draft-note' role='note'><span><b>Bản nháp V2.</b> Chữ gạch chân chấm vàng là chỗ cần chị xác nhận hoặc bổ sung.</span><button type='button' aria-label='Đóng' onclick='this.parentNode.remove()'>&times;</button></div>
 <script>
 const nav=document.getElementById('nav');
 window.addEventListener('scroll',()=>nav.classList.toggle('sc',window.scrollY>60));
@@ -1404,7 +1394,7 @@ document.querySelectorAll('.calendly-btn').forEach(btn=>{
     'tool.master':'Master Plan'
   };
   /* ---- V2: nội dung mới ---- */
-  var CX = function(t){ return "<span class='cx' title='Needs confirmation'>"+t+"</span>"; };
+  var CX = function(t){ return "<span>"+t+"</span>"; };
   Object.assign(EN, {
     'nav.solution':'Journey','nav.start':'Advantages',
     'hero.desc':"Helping manufacturing and trading SME owners with <b>VND 10&ndash;100 billion</b> in revenue prepare their finances to expand safely, borrow and raise capital &mdash; by seeing the business through the eyes of banks and investors.",
@@ -1455,7 +1445,7 @@ document.querySelectorAll('.calendly-btn').forEach(btn=>{
     'usp.p3':'ICF-standard coaching method',
     'case.h':'Real Results',
     'case.l1':'Higher profit margin after 3 months together',
-    'case.m1':CX('A [industry] business')+' &middot; Step 02',
+    'case.m1':'Step 02',
     'case.n2':'3&ndash;4 months',
     'case.l2':'Of costs held in reserve, from negative to surplus cash flow',
     'case.m2':'A start-up &middot; Step 01',
