@@ -654,6 +654,25 @@ footer{background:#04150e;padding:80px 40px 60px;text-align:center;border-top:1p
 @media(min-width:1025px) and (max-height:840px){.hpromise{font-size:15px;padding:7px 14px;margin-top:-18px}.hjn{margin-bottom:20px}.hjn a{font-size:16px}.hjn-n{width:30px;height:30px;font-size:13px}}
 @media(max-width:1024px){.hpromise{margin:-20px auto 4px}}
 @media(max-width:640px){.hpromise{font-size:15px;display:block}.hjn a{font-size:16px}.hjn-n{width:30px;height:30px;font-size:13px}.hstat-n,.hstat-n.lg{font-size:21px;min-height:28px}}
+/* Mục tiêu đồng hành: 3 dòng */
+.hcore-t{display:flex;align-items:center;gap:14px}
+.hcore-t::after{content:'';width:56px;height:1px;background:var(--go);opacity:.6}
+.hjn{gap:14px}
+.hjn a{gap:16px;font-family:var(--fr);font-size:21px;font-weight:600;line-height:1.3;opacity:1}
+.hjn a em,.ostep-t em{font-style:normal;color:var(--gl)}
+.hjn-n{width:44px;height:44px;font-size:16px;border:0;background:linear-gradient(135deg,#E8C870,#C9A24B);color:var(--em);box-shadow:0 0 0 4px rgba(201,162,75,.16);transition:box-shadow .2s}
+.hjn a:hover .hjn-n{box-shadow:0 0 0 6px rgba(201,162,75,.3)}
+.hjn li+li a .hjn-n::before{height:14px;background:rgba(201,162,75,.55)}
+@media(min-width:1025px){.hjn{flex-direction:column;flex-wrap:nowrap;gap:16px;margin-bottom:36px}.hjn a{font-size:24px;gap:18px}.hjn li+li a .hjn-n::before{display:block;height:16px}.hcore-t{margin:14px 0 18px}}
+@media(min-width:1025px) and (max-height:840px){.hjn{gap:12px;margin-bottom:26px}.hjn a{font-size:21px}.hjn-n{width:40px;height:40px;font-size:15px}.hjn li+li a .hjn-n::before{height:12px}}
+@media(max-width:640px){.hjn{gap:12px}.hjn a{font-size:18px;gap:12px}.hjn-n{width:36px;height:36px;font-size:14px}.hjn li+li a .hjn-n::before{height:12px}}
+/* 4 ô chuyên môn trong Về Trinh */
+.abt-stat{margin-top:56px}
+.abt-stat .hstat-i{background:rgba(255,255,255,.05);border-color:rgba(201,162,75,.32);backdrop-filter:none;-webkit-backdrop-filter:none;padding:24px 24px}
+.abt-stat .hstat-l{font-size:14px;line-height:1.5}
+@media(max-width:1024px){.abt-stat{margin-top:40px;grid-template-columns:repeat(2,1fr);max-width:640px;margin-left:auto;margin-right:auto}}
+@media(max-width:1024px){.abt-stat{grid-template-columns:repeat(2,minmax(0,1fr))}}
+@media(max-width:640px){.abt-stat{gap:10px}.abt-stat .hstat-i{padding:16px 14px}.abt-stat .hstat-n{white-space:normal;font-size:19px;min-height:0;line-height:1.2}.abt-stat .hstat-n.lg{font-size:28px}.abt-stat .hstat-l{font-size:12.5px}}
 
 /* Hành trình 3 bước (nền kem) */
 .jn{--iv:#0A3323;--go:#80621C;--gl:#80621C;padding:100px 0;background:#F7F4D5;color:#0A3323;position:relative}
@@ -804,19 +823,13 @@ footer{background:#04150e;padding:80px 40px 60px;text-align:center;border-top:1p
         <div class='hcore-t' data-i18n='hero.core.t'>Mục Tiêu Đồng Hành</div>
         <ol class='hjn'>
           <li><a href='#journey'><span class='hjn-n'>01</span><span data-i18n='hero.core1'>Chiến lược vốn để mở rộng</span></a></li>
-          <li><a href='#journey'><span class='hjn-n'>02</span><span data-i18n='hero.core2'>Tăng trưởng lợi nhuận 20&ndash;50%</span></a></li>
+          <li><a href='#journey'><span class='hjn-n'>02</span><span data-i18n='hero.core2'>Tăng trưởng lợi nhuận <em>20&ndash;50%</em></span></a></li>
           <li><a href='#journey'><span class='hjn-n'>03</span><span data-i18n='hero.core3'>Gia tăng tài sản Doanh nghiệp &amp; tài sản Cá nhân</span></a></li>
         </ol>
       </div>
     </div>
     <div class='hctas hctas-full'>
       <a href='#inv' class='btn bf'><span data-i18n='hero.cta1'>Khám Phá Chương Trình</span></a>
-    </div>
-    <div class='hstat'>
-      <div class='hstat-i' data-i18n='hero.stat1'><span class='hstat-n lg'>10+</span><span class='hstat-l'>Năm Tài Chính &ndash; Ngân Hàng</span></div>
-      <div class='hstat-i' data-i18n='hero.stat2'><span class='hstat-n'>Th.S</span><span class='hstat-l'>Tài Chính (UEH)</span></div>
-      <div class='hstat-i' data-i18n='hero.stat3'><span class='hstat-n'>CFA &middot; CFP &middot; ICF</span><span class='hstat-l'>Chứng Chỉ Tài Chính &amp; Khai Vấn Quốc Tế</span></div>
-      <div class='hstat-i' data-i18n='hero.stat4'><span class='hstat-n'>BCG &middot; McKinsey</span><span class='hstat-l'>Kinh Nghiệm Thực Chiến Chiến Lược 5 Năm Theo Tiêu Chuẩn</span></div>
     </div>
   </div>
 
@@ -934,7 +947,7 @@ footer{background:#04150e;padding:80px 40px 60px;text-align:center;border-top:1p
           </div>
         </div>
         <div class='ostep'>
-          <div class='ostep-h'><span class='ostep-n'>02</span><div><div class='ostep-t' data-i18n='hero.core2'>Tăng trưởng lợi nhuận 20&ndash;50%</div><div class='ostep-s' data-i18n='out.s2'>Chuẩn hóa Hệ thống Tài chính &middot; CFO đồng hành &middot; Nâng tầm năng lực Tài chính</div></div></div>
+          <div class='ostep-h'><span class='ostep-n'>02</span><div><div class='ostep-t' data-i18n='hero.core2'>Tăng trưởng lợi nhuận <em>20&ndash;50%</em></div><div class='ostep-s' data-i18n='out.s2'>Chuẩn hóa Hệ thống Tài chính &middot; CFO đồng hành &middot; Nâng tầm năng lực Tài chính</div></div></div>
           <div class='consult-boxes'>
             <div class='consult-box'>
               <div class='cb-t' data-i18n='out.t1'>Mở báo cáo là biết lãi thật</div>
@@ -1134,6 +1147,12 @@ footer{background:#04150e;padding:80px 40px 60px;text-align:center;border-top:1p
         <p class='abt-cred' data-i18n='abt.cred'>Những chủ doanh nghiệp đã đồng hành cùng Trinh thường ghi nhận Trinh là một người <span style='font-weight:700;color:var(--gl)'>tận tâm và trách nhiệm, thực chiến</span> để tạo ra những giải pháp tài chính thông minh, giúp chủ doanh nghiệp tháo gỡ những khủng hoảng tài chính, tiết kiệm <span class='abt-hl'>hàng chục tỷ đồng</span> mỗi năm, lợi nhuận tăng trưởng <span class='abt-hl'>20&ndash;50%</span> chỉ sau 6&ndash;12 tháng, Start-up bứt phá lợi nhuận gấp <span class='abt-hl'>2&ndash;3 lần</span>.</p>
         <p class='abt-quote' data-i18n='abt.quote'>Triết lý đồng hành: <span>&ldquo;Tôi không chỉ đưa ra <em>lời khuyên</em>, tôi cùng bạn tạo ra <em>kết quả đột phá</em>&rdquo;</span></p>
       </div>
+    </div>
+    <div class='hstat abt-stat fu'>
+      <div class='hstat-i' data-i18n='hero.stat1'><span class='hstat-n lg'>10+</span><span class='hstat-l'>Năm Tài Chính &ndash; Ngân Hàng</span></div>
+      <div class='hstat-i' data-i18n='hero.stat2'><span class='hstat-n'>Th.S</span><span class='hstat-l'>Tài Chính (UEH)</span></div>
+      <div class='hstat-i' data-i18n='hero.stat3'><span class='hstat-n'>CFA &middot; CFP &middot; ICF</span><span class='hstat-l'>Chứng Chỉ Tài Chính &amp; Khai Vấn Quốc Tế</span></div>
+      <div class='hstat-i' data-i18n='hero.stat4'><span class='hstat-n'>BCG &middot; McKinsey</span><span class='hstat-l'>Kinh Nghiệm Thực Chiến Chiến Lược 5 Năm Theo Tiêu Chuẩn</span></div>
     </div>
   </div>
 </section>
@@ -1492,7 +1511,7 @@ document.querySelectorAll('.calendly-btn').forEach(btn=>{
     'hero.promise':"<b>Our goal together:</b> "+CX('surplus cash flow up at least 5% every year'),
     'hero.core.t':'Our Goals Together',
     'hero.core1':'Capital strategy for expansion',
-    'hero.core2':'Grow profit 20&ndash;50%',
+    'hero.core2':'Grow profit <em>20&ndash;50%</em>',
     'hero.core3':'Grow business &amp; personal wealth',
     'jn.badge':'The Partnership Journey',
     'jn.h':'3 steps to turn Business Profit<br>into Personal Wealth',
