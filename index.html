@@ -641,6 +641,7 @@ footer{background:#04150e;padding:80px 40px 60px;text-align:center;border-top:1p
 .hstat-n{white-space:nowrap}
 @media(min-width:1025px){.ht{margin-bottom:16px}.hdesc{margin-bottom:24px}.hcore-t{margin:10px 0 10px}.hjn{flex-direction:row;flex-wrap:wrap;gap:10px 22px;margin-bottom:24px}.hjn a{font-size:17px;gap:10px}.hjn li+li a .hjn-n::before{display:none}}
 @media(min-width:1025px) and (max-height:740px){.hdesc{margin-bottom:14px}.hjn{margin-bottom:14px}.hcore-t{margin:6px 0 8px}}
+@media(min-width:1025px){.hero .cnt{padding-top:84px}.hdesc{font-size:18px;line-height:1.55}}
 @media(min-width:1025px) and (max-height:840px){.hpromise{font-size:15px;padding:7px 14px;margin-top:-18px}.hjn{margin-bottom:20px}.hjn a{font-size:16px}.hjn-n{width:30px;height:30px;font-size:13px}}
 @media(max-width:1024px){.hpromise{margin:-20px auto 4px}}
 @media(max-width:640px){.hpromise{font-size:15px;display:block}.hjn a{font-size:16px}.hjn-n{width:30px;height:30px;font-size:13px}.hstat-n,.hstat-n.lg{font-size:21px;min-height:28px}}
@@ -790,10 +791,8 @@ footer{background:#04150e;padding:80px 40px 60px;text-align:center;border-top:1p
     <div>
       <span class='iey' data-i18n='hero.tag'>Wealth &middot; Freedom &middot; Shine</span>
       <h1 class='ht' data-i18n='hero.title'><span>Kiến Tạo</span><span><em>Di Sản Tài Chính</em></span></h1>
-      <p class='hdesc' data-i18n='hero.desc'>Giúp chủ doanh nghiệp SME sản xuất, thương mại có doanh thu <b>10&ndash;100 tỷ</b> chuẩn bị tài chính để mở rộng an toàn, vay vốn và gọi vốn, bằng cách nhìn doanh nghiệp qua con mắt ngân hàng và nhà đầu tư.</p>
-      <p class='hpromise' data-i18n='hero.promise'><b>Mục tiêu đồng hành:</b> <span>dòng tiền thặng dư tăng ít nhất 5% mỗi năm</span></p>
+      <p class='hdesc' data-i18n='hero.desc'>Giúp Chủ Doanh nghiệp SME nhìn rõ dòng tiền, lợi nhuận và rủi ro, chuyển thành quả kinh doanh thành tài sản cá nhân bền vững thông qua phương pháp khai vấn và cố vấn chuẩn quốc tế với 10+ năm thực chiến trong lĩnh vực Tài chính &ndash; Ngân hàng.</p>
       <div class='hcore-wrap'>
-        <div class='hcore-t' data-i18n='hero.core.t'>Hành trình 3 bước</div>
         <ol class='hjn'>
           <li><a href='#journey'><span class='hjn-n'>01</span><span data-i18n='hero.core1'>Chiến lược vốn để mở rộng</span></a></li>
           <li><a href='#journey'><span class='hjn-n'>02</span><span data-i18n='hero.core2'>Tối ưu lợi nhuận</span></a></li>
@@ -806,9 +805,9 @@ footer{background:#04150e;padding:80px 40px 60px;text-align:center;border-top:1p
     </div>
     <div class='hstat'>
       <div class='hstat-i' data-i18n='hero.stat1'><span class='hstat-n lg'>10+</span><span class='hstat-l'>Năm Tài Chính &ndash; Ngân Hàng</span></div>
-      <div class='hstat-i' data-i18n='hero.stat2'><span class='hstat-n'>ACB</span><span class='hstat-l'><span>Hội Sở &middot; Khối Bán Lẻ</span></span></div>
-      <div class='hstat-i' data-i18n='hero.stat3'><span class='hstat-n'>2 lần</span><span class='hstat-l'>Xây Dựng Chiến Lược 5 Năm</span></div>
-      <div class='hstat-i' data-i18n='hero.stat4'><span class='hstat-n'>Hàng chục tỷ</span><span class='hstat-l'>Tiết Kiệm Mỗi Năm Cho ACB</span></div>
+      <div class='hstat-i' data-i18n='hero.stat2'><span class='hstat-n'>Th.S</span><span class='hstat-l'>Tài Chính (UEH)</span></div>
+      <div class='hstat-i' data-i18n='hero.stat3'><span class='hstat-n'>ICF</span><span class='hstat-l'>Chứng Chỉ Khai Vấn Quốc Tế</span></div>
+      <div class='hstat-i' data-i18n='hero.stat4'><span class='hstat-n'>CFA-CFP</span><span class='hstat-l'>Chứng Chỉ Tài Chính Quốc Tế</span></div>
     </div>
   </div>
 
@@ -1478,15 +1477,11 @@ document.querySelectorAll('.calendly-btn').forEach(btn=>{
   var CX = function(t){ return "<span>"+t+"</span>"; };
   Object.assign(EN, {
     'nav.solution':'Journey','nav.start':'Advantages',
-    'hero.desc':"Helping manufacturing and trading SME owners with <b>VND 10&ndash;100 billion</b> in revenue prepare their finances to expand safely, borrow and raise capital &mdash; by seeing the business through the eyes of banks and investors.",
     'hero.promise':"<b>Our goal together:</b> "+CX('surplus cash flow up at least 5% every year'),
     'hero.core.t':'A 3-step journey',
     'hero.core1':'Capital strategy for expansion',
     'hero.core2':'Optimize profit',
     'hero.core3':'Grow personal wealth',
-    'hero.stat2':"<span class='hstat-n'>ACB</span><span class='hstat-l'>"+CX('Head Office &middot; Retail Banking')+"</span>",
-    'hero.stat3':"<span class='hstat-n'>2&times;</span><span class='hstat-l'>Five-Year Strategy Builds</span>",
-    'hero.stat4':"<span class='hstat-n'>Billions</span><span class='hstat-l'>Saved Every Year for ACB</span>",
     'pain.pd1':"&ldquo;There's plenty of cash in the account, but I'm not sure it's enough for the expansion plan.&rdquo;",
     'pain.s1a':"Opening branches or adding lines on rough estimates, with no cash-flow plan",
     'pain.s1b':"No clarity on how much capital expansion needs, or where it will come from",
