@@ -258,6 +258,15 @@ a{color:inherit;text-decoration:none}
 .consult-box ul{list-style:none;display:flex;flex-direction:column;gap:6px}
 .consult-box li{position:relative;padding-left:18px;font-size:14px;color:var(--iv);opacity:.92;line-height:1.5}
 .consult-box li::before{content:'\2726';position:absolute;left:0;top:2px;color:var(--go);font-size:11px}
+.consult-g{align-items:start}
+@media(min-width:1025px){.consult-v{position:sticky;top:110px}}
+.consult-h{margin-bottom:22px}
+.ostep+.ostep{margin-top:26px}
+.ostep-h{display:flex;align-items:center;gap:14px;margin-bottom:12px}
+.ostep-n{flex:none;display:inline-flex;align-items:center;justify-content:center;width:46px;height:46px;border-radius:50%;background:var(--go);font-family:var(--fr);font-size:19px;font-weight:700;color:var(--em)}
+.ostep-t{font-family:var(--fr);font-size:22px;font-weight:700;color:var(--iv);line-height:1.3}
+.ostep-s{font-size:13.5px;line-height:1.5;color:var(--iv);opacity:.68;margin-top:2px}
+@media(max-width:640px){.ostep-n{width:38px;height:38px;font-size:16px}.ostep-t{font-size:19px}.ostep-s{font-size:12.5px}}
 @media(max-width:640px){.consult-boxes{grid-template-columns:1fr}}
 .abt-cred{font-size:17px;color:var(--iv);opacity:0.95;line-height:1.6;margin-bottom:20px;text-align:justify}
 .abt-hl{font-size:1.35em;font-weight:700;color:var(--gl)}
@@ -897,46 +906,76 @@ footer{background:#04150e;padding:80px 40px 60px;text-align:center;border-top:1p
   </div>
 </section>
 
-<section class='jn' id='journey'>
+<section class='consult' id='journey'>
   <div class='cnt'>
-    <div class='jn-i fu'>
-      <span class='pain-badge' data-i18n='jn.badge'>Hành Trình Đồng Hành</span>
-      <h2 class='st' data-i18n='jn.h'>3 bước Kiến tạo Lợi nhuận Doanh nghiệp<br>thành Tài sản Cá nhân</h2>
-      <div class='gl'></div>
-    </div>
-    <div class='jn-g'>
-      <div class='jn-c fu'>
-        <div class='jn-top'><span class='jn-no'>01</span><span class='jn-arrow' aria-hidden='true'></span></div>
-        <h3 class='jn-t' data-i18n='jn.t1'>Chiến lược vốn để mở rộng</h3>
-        <p class='jn-d' data-i18n='jn.d1'>Chuẩn bị vốn và dòng tiền trước khi mở rộng. Hồ sơ vay vốn, gọi vốn được nhìn qua con mắt ngân hàng và nhà đầu tư.</p>
-        <ul class='jn-list'>
-          <li><b data-i18n='consult.t3'>Tối ưu vốn và dòng tiền</b><span data-i18n='jn.l3'>Cấu trúc vốn và dòng tiền hợp lý; định giá gọi vốn, tư vấn M&amp;A</span></li>
-          <li><b data-i18n='consult.t7'>Xây dựng Kế hoạch và Chiến lược</b><span data-i18n='jn.l7'>Mục tiêu kinh doanh, ngân sách; tầm nhìn chiến lược 3&ndash;5 năm</span></li>
-          <li><b data-i18n='consult.t4'>Quản trị rủi ro chủ động</b><span data-i18n='jn.l4'>Nhận diện rủi ro từ sớm, kiểm soát trước khi thành khủng hoảng</span></li>
-        </ul>
+    <div class='consult-g'>
+      <div class='consult-v fu'>
+        <div class='consult-img'><img src='Expert/Speak.jpg' alt='Coach Trinh tư vấn trực tiếp'/></div>
       </div>
-      <div class='jn-c fu'>
-        <div class='jn-top'><span class='jn-no'>02</span><span class='jn-arrow' aria-hidden='true'></span></div>
-        <h3 class='jn-t' data-i18n='jn.t2'>Tối ưu lợi nhuận</h3>
-        <p class='jn-d' data-i18n='jn.d2'>Tăng biên lợi nhuận bằng một hệ thống tài chính rõ ràng, để mỗi quyết định dựa trên số liệu thay vì cảm tính.</p>
-        <ul class='jn-list'>
-          <li><b data-i18n='consult.t1'>Chuẩn hóa Hệ thống Tài chính</b><span data-i18n='jn.l1'>Quy trình và báo cáo quản trị; đo lường, kiểm soát theo thời gian thực</span></li>
-          <li><b data-i18n='consult.t6'>CFO đồng hành</b><span data-i18n='jn.l6'>Phân tích, cảnh báo định kỳ; cùng CEO ra các quyết định tài chính quan trọng</span></li>
-          <li><b data-i18n='consult.t2'>Nâng tầm năng lực Tài chính</b><span data-i18n='jn.l2'>Coaching 1:1 cho CEO; đào tạo tài chính nội bộ cho doanh nghiệp</span></li>
-        </ul>
-      </div>
-      <div class='jn-c fu'>
-        <div class='jn-top'><span class='jn-no'>03</span></div>
-        <h3 class='jn-t' data-i18n='jn.t3'>Gia tăng tài sản cá nhân</h3>
-        <p class='jn-d' data-i18n='jn.d3'>Tách bạch tiền của bạn và tiền của công ty, rồi chuyển phần lợi nhuận dư thành tài sản dài hạn cho bạn và gia đình.</p>
-        <ul class='jn-list'>
-          <li><b data-i18n='consult.t8'>Mindmap Dòng tiền</b><span data-i18n='jn.l8'>Tách bạch dòng tiền cá nhân và doanh nghiệp; cơ chế quản lý tài khoản</span></li>
-          <li><b data-i18n='consult.t5'>Tăng trưởng tài sản cá nhân</b><span data-i18n='jn.l5'>Chuyển lợi nhuận thành tài sản dài hạn, song hành cùng đà phát triển doanh nghiệp</span></li>
-        </ul>
+      <div class='fu'>
+        <h2 class='consult-h' data-i18n='consult.h'>Một năm tới, bức tranh tài chính của bạn sẽ trông như thế nào?</h2>
+        <div class='ostep'>
+          <div class='ostep-h'><span class='ostep-n'>01</span><div><div class='ostep-t' data-i18n='hero.core1'>Chiến lược vốn để mở rộng</div><div class='ostep-s' data-i18n='out.s1'>Tối ưu vốn và dòng tiền &middot; Kế hoạch và Chiến lược &middot; Quản trị rủi ro</div></div></div>
+          <div class='consult-boxes'>
+            <div class='consult-box'>
+              <div class='cb-t' data-i18n='out.t2'>Biết rõ mở rộng cần bao nhiêu vốn</div>
+              <ul>
+                <li data-i18n='out.a2'>Biết vốn lấy từ đâu và chi phí vốn bao nhiêu</li>
+                <li data-i18n='out.b2'>Hồ sơ vay vốn, gọi vốn sẵn sàng trước khi cần</li>
+              </ul>
+            </div>
+            <div class='consult-box'>
+              <div class='cb-t' data-i18n='out.t3'>Vững vàng trước biến cố</div>
+              <ul>
+                <li data-i18n='out.a3'>Biết công ty trụ được bao lâu nếu doanh thu chững lại</li>
+                <li data-i18n='out.b3'>Có quỹ dự phòng và phương án cho những rủi ro lớn nhất</li>
+              </ul>
+            </div>
+          </div>
+        </div>
+        <div class='ostep'>
+          <div class='ostep-h'><span class='ostep-n'>02</span><div><div class='ostep-t' data-i18n='hero.core2'>Tăng trưởng lợi nhuận 20&ndash;50%</div><div class='ostep-s' data-i18n='out.s2'>Chuẩn hóa Hệ thống Tài chính &middot; CFO đồng hành &middot; Nâng tầm năng lực Tài chính</div></div></div>
+          <div class='consult-boxes'>
+            <div class='consult-box'>
+              <div class='cb-t' data-i18n='out.t1'>Mở báo cáo là biết lãi thật</div>
+              <ul>
+                <li data-i18n='out.a1'>Số liệu các phòng ban khớp nhau, không còn mỗi nơi một con số</li>
+                <li data-i18n='out.b1'>Báo cáo quản trị đọc nhanh, dùng được ngay để ra quyết định</li>
+              </ul>
+            </div>
+            <div class='consult-box'>
+              <div class='cb-t' data-i18n='out.t4'>Không còn ra quyết định lớn một mình</div>
+              <ul>
+                <li data-i18n='out.a4'>Có người cùng đọc số, cảnh báo sớm khi kết quả đi lệch kế hoạch</li>
+                <li data-i18n='out.b4'>Đội ngũ hiểu tài chính, cùng nói một ngôn ngữ số liệu</li>
+              </ul>
+            </div>
+          </div>
+        </div>
+        <div class='ostep'>
+          <div class='ostep-h'><span class='ostep-n'>03</span><div><div class='ostep-t' data-i18n='hero.core3'>Gia tăng tài sản Doanh nghiệp &amp; tài sản Cá nhân</div><div class='ostep-s' data-i18n='out.s3'>Mindmap Dòng tiền &middot; Tăng trưởng tài sản cá nhân</div></div></div>
+          <div class='consult-boxes'>
+            <div class='consult-box'>
+              <div class='cb-t' data-i18n='out.t5'>Tiền nhà và tiền công ty tách bạch</div>
+              <ul>
+                <li data-i18n='out.a5'>Không còn lấy tiền túi bù công ty, rút tiền công ty lo việc riêng</li>
+                <li data-i18n='out.b5'>Có cơ chế quản lý tài khoản rõ ràng cho cả hai bên</li>
+              </ul>
+            </div>
+            <div class='consult-box'>
+              <div class='cb-t' data-i18n='out.t6'>Lợi nhuận thành tài sản của gia đình</div>
+              <ul>
+                <li data-i18n='out.a6'>Một phần lợi nhuận được chuyển đều đặn thành tài sản dài hạn</li>
+                <li data-i18n='out.b6'>Tài sản cá nhân tăng song hành cùng doanh nghiệp</li>
+              </ul>
+            </div>
+          </div>
+        </div>
       </div>
     </div>
   </div>
 </section>
+
 <section class='car' id='car'>
   <div class='cnt'>
     <div class='car-i fu'>
@@ -1084,7 +1123,7 @@ footer{background:#04150e;padding:80px 40px 60px;text-align:center;border-top:1p
       <div class='fu'>
         <div class='abt-hdg' data-i18n='abt.hdg'>Gặp Cố vấn Tài chính</div>
         <div class='abt-name'>Phan Tuyết Trinh</div>
-        <p class='abt-d' data-i18n='abt.d'>Hơn 10 năm trong ngành Tài chính &ndash; Ngân hàng. Trinh bắt đầu tại Khối Tài chính, đi từ nhân viên, chuyên viên đến <span>Giám đốc Tài chính Khối Bán lẻ</span>. Trinh trực tiếp tư vấn cho Ban điều hành và các công ty con, xây dựng kế hoạch kinh doanh và chiến lược phát triển dài hạn. Bên ngoài ngân hàng, Trinh đồng hành cùng các doanh nghiệp SME và Start-up.</p>
+        <p class='abt-d' data-i18n='abt.d'>Với 10+ năm kinh nghiệm ở vai trò CFO, Cố vấn Tài chính và Financial Coach tại Ngân hàng hàng đầu Việt Nam (ACB) và các Doanh nghiệp SME/Start-up, Trinh thấu hiểu sâu sắc nỗi đau của Chủ Doanh nghiệp, sát cánh xây dựng bản đồ tài chính thông minh, giúp Doanh nghiệp vững tay lái đạt sự thịnh vượng và phát triển bền vững qua nhiều thế hệ.</p>
         <ul class='abt-ach' data-i18n='abt.ach'>
           <li>2 lần tham gia xây dựng chiến lược 5 năm của ngân hàng</li>
           <li>Giúp Ban điều hành tiết kiệm hàng chục tỷ đồng mỗi năm</li>
@@ -1092,65 +1131,8 @@ footer{background:#04150e;padding:80px 40px 60px;text-align:center;border-top:1p
           <li>Nhiều năm đạt danh hiệu nhân viên xuất sắc</li>
           <li>Thạc sĩ Tài chính (UEH) &middot; Chứng chỉ khai vấn ICF &middot; CFA-CFP</li>
         </ul>
-        <p class='abt-cred' data-i18n='abt.cred'>Những chủ doanh nghiệp đã đồng hành cùng Trinh thường ghi nhận Trinh là một người <span style='font-weight:700;color:var(--gl)'>tận tâm và trách nhiệm, thực chiến</span> để tạo ra những giải pháp tài chính thông minh, giúp chủ doanh nghiệp tháo gỡ những khủng hoảng tài chính, tiết kiệm <span class='abt-hl'>hàng chục tỷ đồng</span> mỗi năm, lợi nhuận tăng trưởng <span class='abt-hl'>20&ndash;50%</span> chỉ sau 6&ndash;12 tháng đồng hành, Start-up bứt phá lợi nhuận gấp <span class='abt-hl'>2&ndash;3 lần</span>.</p>
+        <p class='abt-cred' data-i18n='abt.cred'>Những chủ doanh nghiệp đã đồng hành cùng Trinh thường ghi nhận Trinh là một người <span style='font-weight:700;color:var(--gl)'>tận tâm và trách nhiệm, thực chiến</span> để tạo ra những giải pháp tài chính thông minh, giúp chủ doanh nghiệp tháo gỡ những khủng hoảng tài chính, tiết kiệm <span class='abt-hl'>hàng chục tỷ đồng</span> mỗi năm, lợi nhuận tăng trưởng <span class='abt-hl'>20&ndash;50%</span> chỉ sau 6&ndash;12 tháng, Start-up bứt phá lợi nhuận gấp <span class='abt-hl'>2&ndash;3 lần</span>.</p>
         <p class='abt-quote' data-i18n='abt.quote'>Triết lý đồng hành: <span>&ldquo;Tôi không chỉ đưa ra <em>lời khuyên</em>, tôi cùng bạn tạo ra <em>kết quả đột phá</em>&rdquo;</span></p>
-      </div>
-    </div>
-  </div>
-</section>
-
-<section class='consult' id='consult'>
-  <div class='cnt'>
-    <div class='consult-g'>
-      <div class='consult-v fu'>
-        <div class='consult-img'><img src='Expert/Speak.jpg' alt='Coach Trinh tư vấn trực tiếp'/></div>
-      </div>
-      <div class='fu'>
-        <h2 class='consult-h' data-i18n='consult.h'>Một năm tới, bức tranh tài chính của bạn sẽ trông như thế nào?</h2>
-        <div class='consult-boxes'>
-          <div class='consult-box'>
-            <div class='cb-t' data-i18n='out.t1'>Mở báo cáo là biết lãi thật</div>
-            <ul>
-              <li data-i18n='out.a1'>Số liệu các phòng ban khớp nhau, không còn mỗi nơi một con số</li>
-              <li data-i18n='out.b1'>Báo cáo quản trị đọc nhanh, dùng được ngay để ra quyết định</li>
-            </ul>
-          </div>
-          <div class='consult-box'>
-            <div class='cb-t' data-i18n='out.t2'>Biết rõ mở rộng cần bao nhiêu vốn</div>
-            <ul>
-              <li data-i18n='out.a2'>Biết vốn lấy từ đâu và chi phí vốn bao nhiêu</li>
-              <li data-i18n='out.b2'>Hồ sơ vay vốn, gọi vốn sẵn sàng trước khi cần</li>
-            </ul>
-          </div>
-          <div class='consult-box'>
-            <div class='cb-t' data-i18n='out.t3'>Vững vàng trước biến cố</div>
-            <ul>
-              <li data-i18n='out.a3'>Biết công ty trụ được bao lâu nếu doanh thu chững lại</li>
-              <li data-i18n='out.b3'>Có quỹ dự phòng và phương án cho những rủi ro lớn nhất</li>
-            </ul>
-          </div>
-          <div class='consult-box'>
-            <div class='cb-t' data-i18n='out.t4'>Không còn ra quyết định lớn một mình</div>
-            <ul>
-              <li data-i18n='out.a4'>Có người cùng đọc số, cảnh báo sớm khi kết quả đi lệch kế hoạch</li>
-              <li data-i18n='out.b4'>Đội ngũ hiểu tài chính, cùng nói một ngôn ngữ số liệu</li>
-            </ul>
-          </div>
-          <div class='consult-box'>
-            <div class='cb-t' data-i18n='out.t5'>Tiền nhà và tiền công ty tách bạch</div>
-            <ul>
-              <li data-i18n='out.a5'>Không còn lấy tiền túi bù công ty, rút tiền công ty lo việc riêng</li>
-              <li data-i18n='out.b5'>Có cơ chế quản lý tài khoản rõ ràng cho cả hai bên</li>
-            </ul>
-          </div>
-          <div class='consult-box'>
-            <div class='cb-t' data-i18n='out.t6'>Lợi nhuận thành tài sản của gia đình</div>
-            <ul>
-              <li data-i18n='out.a6'>Một phần lợi nhuận được chuyển đều đặn thành tài sản dài hạn</li>
-              <li data-i18n='out.b6'>Tài sản cá nhân tăng song hành cùng doanh nghiệp</li>
-            </ul>
-          </div>
-        </div>
       </div>
     </div>
   </div>
@@ -1411,8 +1393,8 @@ document.querySelectorAll('.calendly-btn').forEach(btn=>{
     'hero.stat3':"<span class='hstat-n'>CFA &middot; CFP &middot; ICF</span><span class='hstat-l'>International Finance &amp; Coaching Credentials</span>",
     'hero.stat4':"<span class='hstat-n'>BCG &middot; McKinsey</span><span class='hstat-l'>5 Years of Hands-on Strategy Work to Their Standards</span>",
     'abt.hdg':'Meet the Financial Advisory',
-    'abt.d':"With 10+ years as a CFO, Financial Advisor and Financial Advisory at a leading Vietnamese bank (ACB) and across SMEs and start-ups, Trinh deeply understands the pain of business owners &mdash; and works alongside them to build a smart financial map that keeps the business steady, prosperous and sustainable across generations.",
-    'abt.cred':"Business owners who've worked with Trinh often describe her as <span style='font-weight:700;color:var(--gl)'>dedicated and accountable, hands-on</span> in crafting smart financial solutions that help them break through financial crises, save <span class='abt-hl'>tens of billions of VND</span> every year, grow profit <span class='abt-hl'>20&ndash;50%</span> in just 6&ndash;12 months of working together, and multiply start-up profit <span class='abt-hl'>2&ndash;3&times;</span>.",
+    'abt.d':"With 10+ years as a CFO, Financial Advisor and Financial Coach at a leading Vietnamese bank (ACB) and across SMEs and start-ups, Trinh deeply understands the pain of business owners &mdash; and works alongside them to build a smart financial map that keeps the business steady, prosperous and sustainable across generations.",
+    'abt.cred':"Business owners who've worked with Trinh often describe her as <span style='font-weight:700;color:var(--gl)'>dedicated and accountable, hands-on</span> in crafting smart financial solutions that help them break through financial crises, save <span class='abt-hl'>tens of billions of VND</span> every year, grow profit <span class='abt-hl'>20&ndash;50%</span> in just 6&ndash;12 months, and multiply start-up profit <span class='abt-hl'>2&ndash;3&times;</span>.",
     'abt.quote':"Coaching philosophy: <span>&ldquo;I don't just give <em>advice</em> &mdash; I work with you to create <em>breakthrough results</em>&rdquo;</span>",
     'pain.badge':'Does This Sound Like You?',
     'pain.h':'Growth on the outside,<br>unease on the inside.',
@@ -1541,6 +1523,9 @@ document.querySelectorAll('.calendly-btn').forEach(btn=>{
     'usp.t3':'Coaching that shifts mindset',
     'usp.d3':'The right questions help owners see their habit of deciding on gut feeling, and change their financial mindset for good.',
     'usp.p3':'ICF-standard coaching method',
+    'out.s1':"Capital &amp; cash-flow optimization &middot; Planning &amp; strategy &middot; Risk management",
+    'out.s2':"Standardized finance system &middot; CFO by your side &middot; Financial capability building",
+    'out.s3':"Cash Flow Mindmap &middot; Personal wealth growth",
     'out.t1':"Open the report and see your real profit",
     'out.a1':"Every department's numbers match, no more conflicting figures",
     'out.b1':"Management reports that are quick to read and ready for decisions",
@@ -1570,7 +1555,6 @@ document.querySelectorAll('.calendly-btn').forEach(btn=>{
     'case.m3':'Hands-on at ACB',
     'case.l4':'Results for Step 03: Grow personal wealth',
     'abt.hdg':'Meet your Financial Advisor',
-    'abt.d':"10+ years in Finance &amp; Banking. Trinh started in the Finance Division, rising from staff and specialist to "+CX('Chief Financial Officer of the Retail Banking Division')+". She advises the Executive Board and subsidiaries directly, building business plans and long-term development strategy. Outside the bank, she works alongside SMEs and start-ups.",
     'abt.ach':"<li>Two five-year strategy builds for the bank</li><li>Helped the Executive Board save tens of billions of VND every year</li><li>"+CX('Top 10')+" in The Next Leader, ACB's future-leaders program</li><li>Outstanding Employee award in multiple years</li><li>MSc in Finance (UEH) &middot; ICF coaching credential &middot; CFA-CFP</li>",
     'rm.get1':"<b>You get:</b> a financial health score and rating in 3&ndash;5 minutes.",
     'rm.get2':"<b>You get:</b> a business plan, budget and 3&ndash;5 year capital strategy.",
