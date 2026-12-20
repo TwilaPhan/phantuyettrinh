@@ -163,16 +163,94 @@ footer{text-align:center;padding:32px 24px;border-top:1px solid rgba(201,162,75,
   .hd-logo img{width:34px;height:34px}
   .progress-wrap{top:57px}
 }
+/* Đồng bộ giao diện với trang chủ */
+body{background:linear-gradient(160deg,#0A3323 0%,#123f2c 55%,#1f3a12 100%) fixed}
+header{padding:14px 40px;gap:20px;background:rgba(10,51,35,.98);backdrop-filter:blur(12px);-webkit-backdrop-filter:blur(12px);border-bottom:1px solid rgba(201,162,75,.2)}
+.hd-logo{gap:16px;font-size:28px;white-space:nowrap;text-align:left}
+.hd-logo img{width:60px;height:60px}
+.hd-logo small{font-size:14px;font-weight:700;margin-top:-4px}
+.hd-right{gap:24px}
+.hd-back{position:relative;border:0;padding:0;font-size:15px;font-weight:600;letter-spacing:2px;text-transform:uppercase;opacity:.9;white-space:nowrap}
+.hd-back::after{content:'';position:absolute;bottom:-4px;left:0;right:0;height:2px;background:var(--go);transform:scaleX(0);transition:var(--tr)}
+.hd-back:hover{opacity:1}.hd-back:hover::after{transform:scaleX(1)}
+.lang-switch{font-size:14px}
+.lang-switch button{opacity:.72}
+.btn{position:relative;overflow:hidden;border-radius:10px;letter-spacing:4px}
+.btn:active{transform:scale(.96)}
+.btn span{position:relative;z-index:1}
+.hd-cta{padding:12px 28px;font-size:15px;letter-spacing:3px;white-space:nowrap}
+@keyframes btnPulse{0%{box-shadow:0 0 0 0 var(--go)}70%{box-shadow:0 0 0 12px transparent}100%{box-shadow:0 0 0 0 transparent}}
+@keyframes btnShine{0%,55%{left:-70%}100%{left:130%}}
+.btn.bf:not(:disabled){animation:btnPulse 2.4s ease-out infinite}
+.btn.bf:not(:disabled)::after{content:'';position:absolute;top:0;left:-70%;width:45%;height:100%;background:linear-gradient(100deg,transparent,rgba(255,255,255,.55),transparent);transform:skewX(-20deg);pointer-events:none;animation:btnShine 3.2s ease-in-out infinite}
+.progress-wrap{background:rgba(10,51,35,.96);backdrop-filter:blur(8px);-webkit-backdrop-filter:blur(8px)}
+.intro{position:relative}
+.intro::before{content:'';position:absolute;inset:-40px 0 0;background:radial-gradient(ellipse at 50% 20%,rgba(201,162,75,.12) 0%,transparent 65%);pointer-events:none;z-index:-1}
+.intro-badge{display:flex;align-items:center;justify-content:center;gap:16px;border:0;border-radius:0;padding:0;font-size:16px;font-weight:600;letter-spacing:4px;margin-bottom:22px}
+.intro-badge::before,.intro-badge::after{content:'';flex:1;max-width:80px;height:1px;background:linear-gradient(to right,transparent,var(--go))}
+.intro-badge::after{background:linear-gradient(to left,transparent,var(--go))}
+.intro h1{font-family:var(--fs)}
+.pillar-prev-c,.q-card{border-radius:16px;border-color:rgba(201,162,75,.3)}
+.pillar-prev-c{transition:var(--tr)}
+.pillar-prev-c:hover{border-color:var(--go);transform:translateY(-3px)}
+footer{background:#04150e;padding:72px 40px 48px;text-align:center;border-top:1px solid rgba(201,162,75,.2);font-size:16px;opacity:1}
+.ftop{max-width:1140px;margin:0 auto 40px;display:flex;align-items:flex-start;justify-content:space-between;gap:24px;flex-wrap:wrap}
+.fcontact,.fsecure{display:flex;flex-direction:column;align-items:flex-start;gap:10px;text-align:left}
+.fl{font-family:var(--fb);font-size:14px;font-weight:700;letter-spacing:2px;text-transform:uppercase;color:var(--eu);opacity:.9}
+.fcontact a{margin-top:-4px;font-size:20px;font-weight:700;letter-spacing:.5px;color:var(--iv);transition:color .3s}
+.fcontact a:hover{color:var(--go)}
+.fsecure{max-width:320px}
+.fsecure p{font-size:16px;letter-spacing:.3px;line-height:1.5;color:var(--iv);margin:0}
+.ftg{font-size:16px;font-weight:600;letter-spacing:3px;text-transform:uppercase;color:var(--eu);opacity:.9}
+.ftg-sep{color:var(--go);font-size:.85em;margin:0 .6em;letter-spacing:0}
+.fnote{max-width:760px;margin:22px auto 0;font-size:14px;line-height:1.6;color:rgba(247,244,213,.55)}
+.fcp{font-size:15px;color:rgba(247,244,213,.5);letter-spacing:1px;margin-top:24px}
+@media(max-width:820px){
+  header{padding:12px 20px}
+  .hd-logo{font-size:20px;gap:10px}
+  .hd-logo img{width:44px;height:44px}
+  .hd-logo small{font-size:11px;letter-spacing:1px}
+  .hd-back{display:none}
+  .hd-right{gap:14px}
+  .hd-cta{padding:10px 16px;font-size:12px;letter-spacing:1.5px}
+}
+@media(max-width:640px){
+  header{padding:10px 14px;gap:10px}
+  .hd-logo{font-size:15px;gap:6px}
+  .hd-logo img{width:32px;height:32px}
+  .hd-logo small{font-size:8px;letter-spacing:.3px;margin-top:-2px}
+  .hd-right{gap:10px}
+  .lang-switch{font-size:13px}
+  .hd-cta{padding:8px 11px;font-size:10.5px;letter-spacing:1px}
+  .intro-badge{font-size:13px;letter-spacing:3px;gap:12px}
+  .btn:not(.hd-cta){padding:15px 26px;font-size:15px;letter-spacing:2px}
+  footer{padding:48px 20px 36px}
+  .ftop{flex-direction:column;align-items:flex-start;gap:28px}
+  .fcontact a{font-size:17px;letter-spacing:0;overflow-wrap:anywhere}
+  .ftg{font-size:13px;letter-spacing:2px;line-height:1.8}
+}
+@media(max-width:440px){
+  header{padding:10px 12px;gap:8px}
+  .hd-logo{font-size:12.5px;gap:5px;min-width:0}
+  .hd-logo img{width:28px;height:28px}
+  .hd-logo small{font-size:7.5px;letter-spacing:.2px}
+  .hd-right{gap:8px}
+  .lang-switch{font-size:12px;gap:2px}
+  .lang-switch button{padding:2px}
+  .hd-cta{padding:7px 9px;font-size:9.5px;letter-spacing:.5px}
+}
+@media(max-width:340px){.hd-logo>div{display:none}}
 </style>
 </head>
 <body>
 <header>
-  <div class='hd-logo'><img src='Branding/Logo-cropped.png' alt='Financial Advisory Logo'/><div>Tài Chính Doanh Chủ<small>Financial Advisory</small></div></div>
+  <a class='hd-logo' href='index.html'><img src='Branding/Logo-cropped.png' alt='Financial Advisory Logo'/><div>Tài Chính Doanh Chủ<small>Financial Advisory</small></div></a>
   <div class='hd-right'>
+    <a class='hd-back' href='index.html' data-i18n='hd.back'>&larr; Về Trang Chủ</a>
     <div class='lang-switch' role='group' aria-label='Language'>
       <button type='button' data-lang='vi'>VI</button><span class='sep'>/</span><button type='button' data-lang='en'>EN</button>
     </div>
-    <a class='hd-back' href='index.html' data-i18n='hd.back'>&larr; Về Trang Chủ</a>
+    <a href='https://calendly.com/coachtrinhphan/60min' target='_blank' rel='noopener' class='btn calendly-btn hd-cta'><span data-i18n='nav.book'>Đặt Lịch Ngay</span></a>
   </div>
 </header>
 
@@ -295,7 +373,23 @@ footer{text-align:center;padding:32px 24px;border-top:1px solid rgba(201,162,75,
   </div>
 </section>
 
-<footer data-i18n='footer'>Financial Advisory &middot; Kiến Tạo Di Sản Tài Chính &middot; Bộ câu hỏi tham khảo tinh thần Finance Function Framework (PwC), điều chỉnh cho SME Việt Nam. Đây là công cụ sàng lọc ban đầu, không thay thế đánh giá chuyên môn chi tiết.</footer>
+<footer>
+  <div class='ftop'>
+    <a class='hd-logo' href='index.html'><img src='Branding/Logo-cropped.png' alt='Financial Advisory Logo'/><div>Tài Chính Doanh Chủ<small>Financial Advisory</small></div></a>
+    <div class='fcontact'>
+      <span class='fl' data-i18n='foot.contact'>Liên Hệ</span>
+      <a href='mailto:coachtrinhphan@gmail.com'>coachtrinhphan@gmail.com</a>
+      <a href='tel:0937511594'>093 751 1594</a>
+    </div>
+    <div class='fsecure'>
+      <span class='fl' data-i18n='foot.secure.t'>Bảo Mật</span>
+      <p data-i18n='foot.secure.d'>Mọi thông tin bạn chia sẻ được bảo mật, chỉ dùng để tư vấn trực tiếp.</p>
+    </div>
+  </div>
+  <div class='ftg' data-i18n='foot.tagline'>Kiến Tạo Di Sản Tài Chính <span class='ftg-sep'>&#10022;</span> Bền Vững Qua Nhiều Thế Hệ</div>
+  <p class='fnote' data-i18n='footer'>Bộ câu hỏi tham khảo tinh thần Finance Function Framework (PwC), điều chỉnh cho SME Việt Nam. Đây là công cụ sàng lọc ban đầu, không thay thế đánh giá chuyên môn chi tiết.</p>
+  <div class='fcp'>&copy; 2026 Phan Tuyết Trinh.</div>
+</footer>
 
 <script src="https://assets.calendly.com/assets/external/widget.js" async></script>
 <script>
@@ -395,7 +489,8 @@ const S_EN={
   'lead.success':'&#10003; Thank you! Trinh will contact you within 24 hours.',
   'lead.submit':'Send Results &amp; Book a Call',
   'retake':"Want to retake it? <a href='javascript:location.reload()'>Start over</a>",
-  'footer':'Financial Advisory &middot; Building Financial Legacy &middot; Questions adapted in the spirit of the Finance Function Framework (PwC), tailored for Vietnamese SMEs. This is an initial screening tool, not a substitute for a detailed professional assessment.',
+  'nav.book':'Book a Call','foot.contact':'Contact','foot.secure.t':'Privacy','foot.secure.d':'All information you share is kept confidential and used only for direct consultation.','foot.tagline':"Building Financial Legacy <span class='ftg-sep'>&#10022;</span> Enduring Across Generations",
+  'footer':'Questions adapted in the spirit of the Finance Function Framework (PwC), tailored for Vietnamese SMEs. This is an initial screening tool, not a substitute for a detailed professional assessment.',
   'ph.name':'Full Name','ph.email':'Email','ph.phone':'Phone Number','ph.company':'Company Name'
 };
 const TITLE_I18N={vi:document.title,en:'Business Financial Health Assessment - Financial Advisory'};
@@ -602,6 +697,8 @@ document.getElementById('lead-submit').addEventListener('click',(e)=>{
   if(window.Calendly){Calendly.initPopupWidget({url});}
   else{window.open(url,'_blank');}
 });
+function syncHd(){var h=document.querySelector('header'),p=document.getElementById('progress-wrap');if(h&&p)p.style.top=h.offsetHeight+'px';}
+window.addEventListener('resize',syncHd);window.addEventListener('load',syncHd);syncHd();
 document.querySelectorAll('.calendly-btn').forEach(btn=>{
   btn.addEventListener('click',function(e){
     e.preventDefault();
